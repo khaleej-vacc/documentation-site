@@ -6,7 +6,12 @@ All aircraft shall be sequenced within the limitations listed within Section 3.1
 ---
 
 ### 3.1 Standard Terminal Arrival Routes (STAR) 
-Bahrain offers 3 different **Standard Terminal Arrival Routes (STAR)** which are to be assigned to aircraft entering the **Bahrain Terminal Maneuvering Area (TMA)** these will either be assigned by the En-Route Controller; however, in the absence of an En-Route Controller these should be assigned by the Approach Controller on initial contact with the pilot. 
+Bahrain offers 3 different **Standard Terminal Arrival Routes (STAR)** which are to be assigned to aircraft entering the **Bahrain Terminal Maneuvering Area (TMA)**.
+
+Clearance for the STAR depends on the arrival route:
+
+- **LADNA1** and **ORDIG1**: **Bahrain Approach must clear the aircraft for the STAR** on initial contact with the pilot, regardless of whether an En-Route Controller is online.
+- **KOBOK1**: **Bahrain Approach may clear the aircraft for the STAR only when the ACC Controller is online.**
 
 **Standard Terminal Arrival Routes (STAR)** are assigned based on the arrival routing of the aircraft, typically the last waypoint in an aircraft's Flight Plan (FPL) will be the first waypoint of the **Standard Terminal Arrival Route (STAR)**. 
 
@@ -19,7 +24,7 @@ All **Standard Terminal Arrival Routes (STAR)** arriving into Bahrain are RNAV (
 If an aircraft is not equipped with the required equipment to fly an RNAV1 arrival or are experiencing GPS jamming/spoofing they must inform the **Approach Controller** that they are unable to fly the assigned STAR they should then be issued vectors for the arrival and the **Standard Terminal Arrival Route (STAR)** cancelled.
 
 #### 3.1.1 KOBOK ONE RNAV ARRIVAL (KOBOK1)
-This **Standard Terminal Arrival Route (STAR)** is designed to bring aircraft arriving from the North West into the **Terminal Maneuvering Area (TMA)** and is suitable for both RWY12L/30R. Aircraft will be expected to maintain altitude until cleared for the approach. As stated in Section 3.3.1 it is the responsibility of the Approach Controller to ensure traffic is managed effectively on all Standard Terminal Arrival Routings (STAR). 
+This **Standard Terminal Arrival Route (STAR)** is designed to bring aircraft arriving from the North West into the **Terminal Maneuvering Area (TMA)** and is suitable for both RWY12L/30R. Aircraft will be expected to maintain altitude until cleared for the approach. As stated in Section 3.1 it is the responsibility of the Approach Controller to ensure traffic is managed effectively on all Standard Terminal Arrival Routings (STAR). 
 
 | **Waypoint** | **Recommended Speed Restriction** | **Altitude Range** |
 |:------------:|:---------------------------------:|:------------------:|
@@ -33,7 +38,7 @@ This **Standard Terminal Arrival Route (STAR)** is designed to bring aircraft ar
 Once the aircraft reaches NAGAT or ALRAS they should be assigned either a heading to leave each respective fix on either for base turn or to extend the downwind leg further for separation. 
 
 #### 3.1.2 LADNA ONE RNAV ARRIVAL (LADNA1)
-This **Standard Terminal Arrival Route (STAR)** is designed to bring aircraft arriving from the West into the **Terminal Maneuvering Area (TMA)** and is suitable for both RWY12L/30R. Aircraft will be expected to maintain altitude until cleared for the approach. As stated in Section 3.2.1 it is the responsibility of the Approach Controller to ensure traffic is managed effectively on all Standard Terminal Arrival Routings (STAR). 
+This **Standard Terminal Arrival Route (STAR)** is designed to bring aircraft arriving from the West into the **Terminal Maneuvering Area (TMA)** and is suitable for both RWY12L/30R. Aircraft will be expected to maintain altitude until cleared for the approach. As stated in Section 3.1 it is the responsibility of the Approach Controller to ensure traffic is managed effectively on all Standard Terminal Arrival Routings (STAR). 
 
 | **Waypoint** | **Recommended Speed Restriction** | **Altitude Range** |
 |:------------:|:---------------------------------:|:------------------:|
@@ -47,7 +52,7 @@ This **Standard Terminal Arrival Route (STAR)** is designed to bring aircraft ar
 Once the aircraft reaches NAGAT or ALRAS they should be assigned either a heading to leave each respective fix on either for base turn or to extend the downwind leg further for separation. 
 
 #### 3.1.3 ORDIG ONE RNAV ARRIVAL (ORDIG1) 
-This **Standard Terminal Arrival Route (STAR)** is designed to bring aircraft arriving from the North East into the **Terminal Maneuvering Area (TMA)** and is suitable for both RWY12L/30R. Aircraft will be expected to maintain altitude until cleared for the approach. As stated in Section 3.2.1 it is the responsibility of the Approach Controller to ensure traffic is managed effectively on all Standard Terminal Arrival Routings (STAR). 
+This **Standard Terminal Arrival Route (STAR)** is designed to bring aircraft arriving from the North East into the **Terminal Maneuvering Area (TMA)** and is suitable for both RWY12L/30R. Aircraft will be expected to maintain altitude until cleared for the approach. As stated in Section 3.1 it is the responsibility of the Approach Controller to ensure traffic is managed effectively on all Standard Terminal Arrival Routings (STAR). 
 
 | **Waypoint** | **Recommended Speed Restriction** | **Altitude Range** |
 |:------------:|:---------------------------------:|:------------------:|
@@ -77,8 +82,14 @@ Upon initial contact the **Approach Controller** should provide a pilot with the
 
 > **Approach Controller:** _**"DHX268, identified, expect ILS approach runway 30R, QNH 1010, information A current."**_
 
-If the **ACC Controller** is online and they're arriving from the Bahrain En-Route Environment then Bahrain Radar will provide them with their expected **Standard Terminal Arrival Route (STAR)**. 
-However, the ACC Controller will only tell the aircraft to "expect" a particular runway. It is still the responsibility of the **Approach Controller** to clear the aircraft onto a particular approach and runway. 
+If the **ACC Controller** is online and they're arriving from the Bahrain En-Route Environment then Bahrain Radar may tell the aircraft which **Standard Terminal Arrival Route (STAR)** to expect. 
+However, the ACC Controller will only tell the aircraft to "expect" a particular STAR and runway. It is still the responsibility of the **Approach Controller** to clear the aircraft for the **LADNA1** or **ORDIG1** STAR, and onto a particular approach and runway. 
+
+Aircraft arriving via **KOBOK** may only be cleared for the **KOBOK1** STAR by the **Approach Controller** while the **ACC Controller** is online.
+
+**Example for an aircraft arriving via LADNA or ORDIG (or KOBOK when ACC is online):**
+
+> **Approach Controller:** _**"DHX268, identified, cleared LADNA1 arrival, expect ILS approach runway 30R, QNH 1010, information A current."**_
 
 !!! note "Identifying Aircraft" 
     Remember it is the responsibility of the Approach Controller to ensure all aircraft are identified on initial contact, aircraft should be assigned an individual squawk code if not already and squawking mode 'Charlie' which provides altitude information. 
@@ -125,7 +136,7 @@ If the controller deems it necessary they can cancel the hold by issuing radar v
 > **Approach Controller:** _**GFA164, cancel hold, turn right heading 120°, descend altitude 4000FT, speed 210 kts"**_
 
 ##### 3.3.1.2 Holding Altitudes  
-If placing aircraft in the hold they must always as per Section 3.1 remain vertically separated by 1000FT. When placing multiple aircraft into the same holding pattern they cannot all hold at the same altitude so the **Approach Controller** is responsible for ensuring each aircraft has its own block altitude within the holding pattern. 
+If placing aircraft in the hold they must always as per Section 1.2 remain vertically separated by 1000FT. When placing multiple aircraft into the same holding pattern they cannot all hold at the same altitude so the **Approach Controller** is responsible for ensuring each aircraft has its own block altitude within the holding pattern. 
 
 For instance, the 1st aircraft would enter the hold at 8000FT, 2nd aircraft would enter the hold at 9000FT, 3rd aircraft would enter the hold at 10000FT and so forth. 
 

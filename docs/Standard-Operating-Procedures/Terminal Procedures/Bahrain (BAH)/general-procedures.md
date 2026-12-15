@@ -4,6 +4,7 @@
 | **Revision** | **Effective Date** | **Notes**           |
 |--------------|--------------------|---------------------|
 | Version 1    | 15JUN26            | Initial Publication |
+| Version 2    | 15DEC26            | Updated STAR clearance responsibilities (LADNA1/ORDIG1/KOBOK1); revised NARMI climb limits for OEDF/OEDR; added Doha Radar North climb limits; LADNA release altitude set to 9,000FT; removed Doha Control from coordination tables; corrected section cross-references. |
 
 ## Chapter 1. Position Overview 
 **Bahrain Approach (APP)** is responsible for providing approach radar control services to aircraft departing, arriving or transiting the **Bahrain Terminal Maneuvering Area (TMA)**. It is also the responsibility of the approach controller to ensure aircraft are separated in accordance with the Standard Operating Procedures outlined in this document and ensure a safe and efficient flow of traffic in and out of the airports covered within the TMA.

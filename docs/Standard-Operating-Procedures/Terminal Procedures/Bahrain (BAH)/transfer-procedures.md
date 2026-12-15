@@ -13,7 +13,6 @@ The **Approach Controller** should be aware of which controller an aircraft need
 |     Doha Radar     |     DOH_R1_APP     |       RDR N      |    121.100    |
 |    Bahrain Radar   |     OBBB_CL_CTR    |        ACC       |    122.300    |
 |    Bahrain Radar   |     OBBB_1_CTR     |        ACC       |    127.525    |
-|     Doha Control   |     OTDF_N1_CTR     |       ACC N      |    135.725    |
 |   Jeddah Control   |     OEJD_1_CTR     |       ACC 1      |    126.500    |
 
 ---
@@ -23,7 +22,8 @@ The **Approach Controller** should be aware of which controller an aircraft need
 | Departure airport | Arrival airport | Fix   | Transfer procedures                                                                    |
 |-------------------|-----------------|-------|----------------------------------------------------------------------------------------|
 | OBBI              |       OEJN      | NARMI | Climbed to 12,000FT by Bahrain Approach, released to Dammam Approach for further climb. |
-| OBBI              |       OEDF      | NARMI | Climbed to 6,000FT by Bahrain Approach, released to Dammam Approach.                    |
+| OBBI              |     OEDF/OEDR   | NARMI | Climbed to 6,000FT by Bahrain Approach, released to Dammam Approach.                    |
+| Other (not OBBI)  |     OEDF/OEDR   | NARMI | 8,000FT by NARMI, released to Dammam Approach.                                          |
 | OBBI              |       OTHH/OTBD      | ASTAD | Climbed 11,000FT by Bahrain Approach, released to Doha Radar North.                     |
 
 ---
@@ -33,5 +33,5 @@ The **Approach Controller** should be aware of which controller an aircraft need
 | Departure airport | Arrival airport | Fix   | Transfer procedures                                              |
 |-------------------|-----------------|-------|------------------------------------------------------------------|
 | OTHH/OTBD         |       OBBI      | TULUB | Released by Doha Radar North 12,000FT or below (as coordinated)   |
-| OEDF              |       OBBI      | LADNA | Released by Dammam Approach 7,000FT by LADNA to Bahrain Approach. |
+| OEDF              |       OBBI      | LADNA | Released by Dammam Approach 9,000FT by LADNA to Bahrain Approach. |
 
