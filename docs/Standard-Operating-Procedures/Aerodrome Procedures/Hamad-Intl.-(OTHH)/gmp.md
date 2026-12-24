@@ -203,4 +203,60 @@ Aircraft that have already been cleared to depart using the old configuration sh
 ---
 
 ## 2.8 VFR aircraft
-VFR traffic is not permitted at Hamad International Airport. Pilots intending to fly VFR are advised to operate from Doha International Airport (OTBD) instead.
+VFR operations at Hamad are at the discretion of AIR. At any time, AIR and Approach may impose partial or full restrictions on VFR operations out of OTHH, such as in IMC or during periods of increased IFR activity. It is imperative that GMP is in continuous coordination with AIR for departing VFR traffic. A VFR clearance shall only be issued after prior coordination with AIR.
+
+During such restrictions, VFR traffic may be advised to operate from Doha International Airport (OTBD) instead.
+
+### 2.8.1 VFR departures
+VFR traffic shall be cleared via the most appropriate VFR route towards their destination. If necessary, the clearance may be amended by AIR prior to departure.
+
+All VFR departures shall be assigned a discrete SSR code so that they may be identified on radar.
+
+!!! example
+    **Pilot**: "Hamad Clearance Delivery, A7-LDW, Cirrus SR22, request clearance to Doha International, information X."
+
+    **Controller**: "A7-LDW, Hamad Clearance Delivery, cleared to Doha International via HZM, altitude 1000FT VFR, squawk 2613."
+
+    **Pilot**: "Cleared to Doha International via HZM, altitude 1000FT VFR, squawk 2613, A7-LDW."
+
+    **Controller**: "A7-LDW, readback correct, information X correct, QNH 1016, report ready for start-up."
+
+    **Pilot**: "QNH 1016, wilco, A7-LDW."
+
+### 2.8.2 VFR departures entering controlled airspace
+Any VFR aircraft leaving the CTR and intending to enter controlled airspace (above 2,000FT outside the CTR) must be coordinated with Doha Approach before the clearance is issued. Otherwise, they shall be instructed to remain clear of controlled airspace after leaving the CTR.
+
+All VFR departures shall be assigned a discrete SSR code so that they may be identified on radar.
+
+!!! example
+    **Pilot**: "Hamad Clearance Delivery, A7-LDZ, Cirrus SR22, request departure to the north via TTL, altitude 3500FT."
+
+    **Controller**: "A7-LDZ, Hamad Clearance Delivery, cleared via TTL, altitude 3500FT VFR, squawk 2612."
+
+    **Pilot**: "Cleared via TTL, altitude 3500FT VFR, squawk 2612, A7-LDZ."
+
+    **Controller**: "A7-LDZ, readback correct, information X current, QNH 1016, report ready for start-up."
+
+    **Pilot**: "QNH 1016, wilco, A7-LDZ."
+
+### 2.8.3 VFR circuits
+VFR traffic wishing to remain in the circuit shall be cleared only after prior coordination with AIR.
+
+As per the possible restrictions mentioned in 2.8, VFR traffic may be encouraged to carry out circuits at OTBD during periods of increased IFR activity. GMP must coordinate with AIR in such cases and relay the information to the pilot.
+
+VFR circuits shall not be permitted out of OTHH if any of the aforementioned restrictions from AIR or Approach are in effect.
+
+All VFR circuit traffic shall be assigned a discrete SSR code.
+
+VFR aircraft shall be instructed to conduct circuits on the western runway at an altitude of 1,000FT (left-hand circuits for runway 34L and right-hand circuits for runway 16R), as detailed in section 4.10.3 of the Air Control procedures.
+
+!!! example
+    **Pilot**: "Hamad Clearance Delivery, A7-LDW, Cirrus SR22, request clearance for circuit patterns, information X."
+
+    **Controller**: "A7-LDW, Hamad Clearance Delivery, cleared left-hand circuit runway 34L, altitude 1000FT VFR, squawk 2610."
+
+    **Pilot**: "Cleared left-hand circuit runway 34L, altitude 1000FT VFR, squawk 2610, A7-LDW."
+
+    **Controller**: "A7-LDW, readback correct, information X correct, QNH 1016, report ready for start-up."
+
+    **Pilot**: "QNH 1016, wilco, A7-LDW."

@@ -789,6 +789,8 @@ VFR aircraft already within the CTR when VFR operations are suspended may contin
 ### 4.10.2 VFR departures
 Where a VFR aircraft is departing OTHH, AIR shall coordinate the departure with GMP, who will issue the VFR clearance.
 
+Any aircraft leaving the CTR and intending to enter controlled airspace (above 2,000FT outside the CTR) must be coordinated with Doha Approach.
+
 !!! example
     **Controller**: "ATA, runway 34L, cleared for take-off. After departure, track HZM, remain clear of P45."
 
@@ -797,6 +799,7 @@ VFR touch and go may be conducted at OTHH with prior approval of ATC.
 
 - **Runway:** Pilots are advised to use the western runway (16R/34L), as circuits are flown over land.
 - **Ownership:** AIR 2 owns the VFR downwind and manages circuits, provided they are operating on the western runway. Where only one AIR position is online, AIR 1 covers all runways and the associated airspace (see section 4.9.3).
+- **Circuit direction:** Circuits are left-hand for runway 34L and right-hand for runway 16R.
 - **Circuit height and track:** The VFR downwind for both the western and eastern runways is flown at 1,000FT along the Ras Abu Aboud Road.
 - **After a touch and go:** Aircraft can expect a turn to the west unless otherwise instructed by ATC.
 - **Circuit traffic:** A maximum of **two** aircraft in the circuit at any one time is advised. This limit may be exceeded at the discretion of the controller, and applies regardless of each aircraft's intentions (touch and go, full stop or low approach).
@@ -805,13 +808,13 @@ VFR touch and go may be conducted at OTHH with prior approval of ATC.
     It is the pilot's responsibility to remain clear of restricted areas.
 
 !!! example
-    **Controller**: "APT, report downwind with intentions."
+    **Controller**: "ATA, report downwind with intentions."
 
-    **Controller**: "APT, report final runway 34L, number 1."
+    **Controller**: "ATA, report final runway 34L, number 1."
 
-    **Controller**: "APT, runway 34L, cleared to land/touch and go/low approach."
+    **Controller**: "ATA, runway 34L, cleared to land/touch and go/low approach."
 
-    **Controller**: "APT, runway 34L, cleared touch and go, expect a turn to the west after departure."
+    **Controller**: "ATA, runway 34L, cleared touch and go, expect a turn to the west after departure."
 
 ### 4.10.4 VFR arrivals (northerly configuration)
 The following procedures apply with runways 34L/R in use.
