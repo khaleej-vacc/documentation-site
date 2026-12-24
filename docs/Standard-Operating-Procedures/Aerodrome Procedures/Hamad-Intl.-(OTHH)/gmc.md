@@ -181,9 +181,6 @@ Mandatory taxiway reporting points have been introduced at Hamad. Aircraft are r
 
 The reporting points may **not** be used when RVR is below 600M.
 
-!!! note
-    Taxiway reporting points are not currently provided in any generally available scenery. Until such a time as they are, pilots should not be expected to stop at them and should continue to be issued "hold short of taxiway" instructions as in the existing procedures to avoid confusion.
-
 Reporting points are outlined below:
 
 <p align="center">

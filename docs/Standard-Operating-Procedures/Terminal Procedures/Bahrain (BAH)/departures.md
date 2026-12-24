@@ -27,16 +27,13 @@ Certain flights are subject to climb restrictions due to operational requirement
 
 | **Exit Point**          | **Maximum Authorised Climb from APP** |       **Notes**                                   |
 |:-----------------------:|:-------------------------------------:|:-------------------------------------------------:|
-|       NARMI (OE**)      |                12000FT               |   OBBI departures transiting the Dammam TMA       |
-|       NARMI (OE**)      |                6000FT                |   OBBI departures landing OEDF/OEDR               |
-|       NARMI (OE**)      |                8000FT                |   All other traffic landing OEDF/OEDR, by NARMI   |
+|       NARMI      |                12000FT               |   OBBI departures transiting the Dammam TMA       |
+|       NARMI      |                8000FT                |   All other traffic landing OEDF/OEDR, by NARMI   |
 |       LUBET (OTDF)      |                11000FT               |   OBBI departures where the next sector is Doha Radar North |
 |       TULUB (OTDF)      |                 FL150                |  OEDF/OEDR departures transiting the Bahrain TMA where the next sector is Doha Radar North |
-|       SODAK (OBBB)      |                FL170                  |                                                   |
-|       EGMOR (OBBB)      |                FL170                  |                                                   |
 
 
-- Aircraft departing OBBI whose next sector is Doha Radar North (DOH_R1_APP), including those climbing via B457 TULUB, must be climbed no higher than 11,000FT MSL and must cross TULUB at 11,000FT MSL or below. 
+- Aircraft departing OBBI whose next sector is Doha Radar North (DOH_R1_APP), including those climbing via N318 LUBET, must be climbed no higher than 11,000FT MSL and must cross LUBET at 11,000FT MSL or below. 
 - Aircraft departing OEDF/OEDR that transit the Bahrain TMA and whose next sector is Doha Radar North (DOH_R1_APP), including those climbing via B457 TULUB, must be climbed no higher than FL150 and must cross TULUB at FL150 or below. These aircraft are released to Doha Radar North for further climb, provided they remain clear of other surrounding traffic.
 
 The **Approach Controller** should climb aircraft as per the above table ensuring vertical and lateral separation is maintained between all aircraft operating within the **Bahrain Terminal Maneuvering Area (TMA)**.

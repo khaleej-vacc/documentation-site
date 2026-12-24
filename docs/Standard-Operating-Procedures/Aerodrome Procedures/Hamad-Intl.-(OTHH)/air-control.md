@@ -722,7 +722,7 @@ From the declaration of IMC, VFR traffic at OTHH is suspended, subject to the fo
 - Gulf Helicopters Company operations where IMC has not been declared due to cloud ceiling.
 - Qatar Emiri Air Force flights, although QEAF operations within the OTHH CTR are suspended from RAVC 2.
 
-VFR aircraft already within the CTR may continue and vacate without delay. VFR training is suspended.
+VFR aircraft already within the CTR may continue and vacate without delay. VFR training is suspended. Refer to section 4.10 for VFR operations in normal conditions.
 
 #### Special VFR and helicopter operations
 
@@ -774,3 +774,84 @@ Unless otherwise authorised by the Khaleej vACC staff, GMP (Hamad Clearance Deli
 |---------------|--------------------------------|---------------------------------------|
 |   OTHH_1_TWR  |           N/A                  |       Bandbox                  |
 |   OTHH_2_TWR  |           OTHH_1_TWR,<br>OTHH_1_GND                 |                         |.
+
+---
+
+## 4.10 VFR operations
+
+### 4.10.1 General
+Hamad Tower is only responsible for VFR traffic intending to operate to or from Doha-Hamad (OTHH), and for non-local VFR transits east of Doha International (OTBD). All other VFR traffic is outside the responsibility of Hamad Tower.
+
+VFR operations at OTHH, including VFR training flights, are permitted at the discretion of Hamad Tower. Hamad Tower may refuse or suspend VFR operations at any time, including during IMC (see sections 4.8.1 and 4.8.10) and during periods of high traffic.
+
+VFR aircraft already within the CTR when VFR operations are suspended may continue and vacate the CTR without delay.
+
+### 4.10.2 VFR departures
+Where a VFR aircraft is departing OTHH, AIR shall coordinate the departure with GMP, who will issue the VFR clearance.
+
+!!! example
+    **Controller**: "ATA, runway 34L, cleared for take-off. After departure, track HZM, remain clear of P45."
+
+### 4.10.3 VFR circuits
+VFR touch and go may be conducted at OTHH with prior approval of ATC.
+
+- **Runway:** Pilots are advised to use the western runway (16R/34L), as circuits are flown over land.
+- **Ownership:** AIR 2 owns the VFR downwind and manages circuits, provided they are operating on the western runway. Where only one AIR position is online, AIR 1 covers all runways and the associated airspace (see section 4.9.3).
+- **Circuit height and track:** The VFR downwind for both the western and eastern runways is flown at 1,000FT along the Ras Abu Aboud Road.
+- **After a touch and go:** Aircraft can expect a turn to the west unless otherwise instructed by ATC.
+- **Circuit traffic:** A maximum of **two** aircraft in the circuit at any one time is advised. This limit may be exceeded at the discretion of the controller, and applies regardless of each aircraft's intentions (touch and go, full stop or low approach).
+
+!!! info
+    It is the pilot's responsibility to remain clear of restricted areas.
+
+!!! example
+    **Controller**: "ATA, report downwind with intentions."
+
+    **Controller**: "ATA, report final runway 34L, number 1."
+
+    **Controller**: "ATA, runway 34L, cleared to land/touch and go/low approach."
+
+    **Controller**: "ATA, runway 34L, cleared touch and go, expect a turn to the west after departure."
+
+### 4.10.4 VFR arrivals (northerly configuration)
+The following procedures apply with runways 34L/R in use.
+
+!!! example
+    **Controller**: "A7-LDW, Hamad Tower, join left-hand downwind runway 34L, 1000FT VFR, QNH 1017."
+
+#### 4.10.4.1 Arrivals from the east
+VFR aircraft landing at OTHH from the east shall track to **ESE**, then join **Orange Route 15** to **Orange Hold 16 (OH 16)**.
+
+- If there is no traffic that the VFR aircraft will affect, it may be cleared past OH 16, cross the extended centerlines of runways 16L/R and join left downwind for runway 34L/R.
+- If there is traffic that the VFR aircraft will affect, it shall orbit over OH 16 until the conflict is resolved.
+
+!!! info
+    The Orange Route is suspended from RAVC 1 and may be suspended when the ceiling is below 2,000FT (see section 4.8.1).
+
+#### 4.10.4.2 Arrivals from the north
+VFR aircraft arriving from the north shall enter via **TTL**, then track to **HRB** to join a left downwind for runway 34L/R.
+
+When an aircraft is instructed to track to HRB, it shall be advised to remain clear of prohibited area **P44**.
+
+!!! example
+    **Controller**: "A7-LDW, Hamad Tower, track HRB, 1000FT VFR, remain clear of P44. Report one mile from HRB, QNH 1017."
+
+#### 4.10.4.3 Arrivals from the west
+VFR aircraft arriving from the west shall route via **HZM**, then **HRB**, to enter a left downwind for runway 34L/R.
+
+This shall be coordinated with OTBD_TWR or, if online, a higher controller.
+
+### 4.10.5 VFR routes
+VFR routes within the Doha CTR are published on the Doha Helicopter Route Chart (AD 2.OTBD-CHART-53). The routes shown in purple on the chart may be used by both helicopters and fixed-wing aircraft. The waypoint sequences below are taken from the chart.
+
+| Route | Waypoints (in order) |
+|:-----:|----------------------|
+| BOAT | BOT, SBQ, HMM, ASP, THM (ASP to THM is departures only) |
+| TURTLE | TTL, LSN, DFC, NML, EZD, RDS |
+| DHOW | THM, IZB, MIN, BHR, DOW |
+| MORJAN | THM, IZB, SEF, INT, MOR |
+
+- Flights over Doha City are prohibited below 2,000FT unless authorised by ATC.
+- ATC permission is required for aircraft overflying within 1NM of Banana Island.
+- The Morjan Route is suspended from RAVC 1 (see section 4.8.1).
+- Special VFR and helicopter routing is covered in section 4.8.10.
