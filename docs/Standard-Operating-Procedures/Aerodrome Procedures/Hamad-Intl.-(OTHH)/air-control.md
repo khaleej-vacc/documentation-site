@@ -816,8 +816,7 @@ VFR touch and go may be conducted at OTHH with prior approval of ATC.
 
     **Controller**: "APT, runway 34L, cleared touch and go, expect a turn to the west after departure."
 
-### 4.10.4 VFR arrivals (northerly configuration)
-The following procedures apply with runways 34L/R in use.
+### 4.10.4 VFR arrivals
 
 !!! example
     **Controller**: "A7-LDW, Hamad Tower, join left-hand downwind runway 34L, 1000FT VFR, QNH 1017."
@@ -826,7 +825,7 @@ The following procedures apply with runways 34L/R in use.
 VFR aircraft landing at OTHH from the east shall track to **ESE**, then join **Orange Route 15** to **Orange Hold 16 (OH 16)**.
 
   - If there is no traffic that the VFR aircraft will affect, it may be cleared past OH 16, cross the extended centerlines of runways 16L/R and join left downwind for runway 34L/R.
-  - If there is traffic that the VFR aircraft will affect, it shall orbit over OH 16 until the conflict is resolved.
+  - If there is traffic that the VFR aircraft will affect, it shall orbit over OH 16 until there is an opportunity to proceed.
 
   !!! info
       The Orange Route is suspended from RAVC 1 and may be suspended when the ceiling is below 2,000FT (see section 4.8.1).
