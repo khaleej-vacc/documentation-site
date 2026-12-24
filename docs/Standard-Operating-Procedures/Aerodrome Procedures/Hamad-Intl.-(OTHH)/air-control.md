@@ -792,7 +792,7 @@ Where a VFR aircraft is departing OTHH, AIR shall coordinate the departure with 
 Any aircraft leaving the CTR and intending to enter controlled airspace (above 2,000FT outside the CTR) must be coordinated with Doha Approach.
 
 !!! example
-    **Controller**: "ATA, runway 34L, cleared for take-off. After departure, track HZM, remain clear of P45."
+    **Controller**: "APT, runway 34L, cleared for take-off. After departure, track HZM, remain clear of P45."
 
 ### 4.10.3 VFR circuits
 VFR touch and go may be conducted at OTHH with prior approval of ATC.
@@ -822,27 +822,27 @@ The following procedures apply with runways 34L/R in use.
 !!! example
     **Controller**: "A7-LDW, Hamad Tower, join left-hand downwind runway 34L, 1000FT VFR, QNH 1017."
 
-#### 4.10.4.1 Arrivals from the east
+=== "Arrivals from the east"
 VFR aircraft landing at OTHH from the east shall track to **ESE**, then join **Orange Route 15** to **Orange Hold 16 (OH 16)**.
 
-- If there is no traffic that the VFR aircraft will affect, it may be cleared past OH 16, cross the extended centerlines of runways 16L/R and join left downwind for runway 34L/R.
-- If there is traffic that the VFR aircraft will affect, it shall orbit over OH 16 until the conflict is resolved.
+  - If there is no traffic that the VFR aircraft will affect, it may be cleared past OH 16, cross the extended centerlines of runways 16L/R and join left downwind for runway 34L/R.
+  - If there is traffic that the VFR aircraft will affect, it shall orbit over OH 16 until the conflict is resolved.
 
-!!! info
-    The Orange Route is suspended from RAVC 1 and may be suspended when the ceiling is below 2,000FT (see section 4.8.1).
+  !!! info
+      The Orange Route is suspended from RAVC 1 and may be suspended when the ceiling is below 2,000FT (see section 4.8.1).
 
-#### 4.10.4.2 Arrivals from the north
-VFR aircraft arriving from the north shall enter via **TTL**, then track to **HRB** to join a left downwind for runway 34L/R.
+=== "Arrivals from the north"
+  VFR aircraft arriving from the north shall enter via **TTL**, then track to **HRB** to join a left downwind for runway 34L/R.
 
-When an aircraft is instructed to track to HRB, it shall be advised to remain clear of prohibited area **P44**.
+  When an aircraft is instructed to track to HRB, it shall be advised to remain clear of prohibited area **P44**.
 
-!!! example
-    **Controller**: "A7-LDW, Hamad Tower, track HRB, 1000FT VFR, remain clear of P44. Report one mile from HRB, QNH 1017."
+  !!! example
+      **Controller**: "A7-LDW, Hamad Tower, track HRB, 1000FT VFR, remain clear of P44. Report one mile from HRB, QNH 1017."
 
-#### 4.10.4.3 Arrivals from the west
-VFR aircraft arriving from the west shall route via **HZM**, then **HRB**, to enter a left downwind for runway 34L/R.
+=== "Arrivals from the west"
+  VFR aircraft arriving from the west shall route via **HZM**, then **HRB**, to enter a left downwind for runway 34L/R.
 
-This shall be coordinated with OTBD_TWR or, if online, a higher controller.
+  This shall be coordinated with OTBD_TWR or, if online, a higher controller.
 
 ### 4.10.5 VFR routes
 VFR routes within the Doha CTR are published on the Doha Helicopter Route Chart (AD 2.OTBD-CHART-53). The routes shown in purple on the chart may be used by both helicopters and fixed-wing aircraft. The waypoint sequences below are taken from the chart.
