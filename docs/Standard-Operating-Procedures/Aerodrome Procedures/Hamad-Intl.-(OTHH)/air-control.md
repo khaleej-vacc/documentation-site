@@ -808,13 +808,13 @@ VFR touch and go may be conducted at OTHH with prior approval of ATC.
     It is the pilot's responsibility to remain clear of restricted areas.
 
 !!! example
-    **Controller**: "ATA, report downwind with intentions."
+    **Controller**: "APT, report downwind with intentions."
 
-    **Controller**: "ATA, report final runway 34L, number 1."
+    **Controller**: "APT, report final runway 34L, number 1."
 
-    **Controller**: "ATA, runway 34L, cleared to land/touch and go/low approach."
+    **Controller**: "APT, runway 34L, cleared to land/touch and go/low approach."
 
-    **Controller**: "ATA, runway 34L, cleared touch and go, expect a turn to the west after departure."
+    **Controller**: "APT, runway 34L, cleared touch and go, expect a turn to the west after departure."
 
 ### 4.10.4 VFR arrivals (northerly configuration)
 The following procedures apply with runways 34L/R in use.
