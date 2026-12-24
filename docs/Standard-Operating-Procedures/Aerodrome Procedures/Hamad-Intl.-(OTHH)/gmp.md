@@ -157,7 +157,7 @@ If an aircraft requires a reroute, they shall be informed of such as soon as the
 The Khaleej vACC Operations Department maintains an up-to-date route database on SimBrief. These routes can be accessed by selecting the "User Submitted Routes" option, highlighted in purple, when planning a flight.
 
 !!! example
-    **Controller**: "QTR30N, cleared to Zagreb via the TULUB2E departure, ALSEM - B457 - KINID, flight planned route. Climb via the SID altitude 4000FT, squawk 2612."
+    **Controller**: "QTR30N, cleared to Zagreb via the TULUB2A departure, ALSEM - B457 - KINID, flight planned route. Climb via the SID altitude 10000FT, squawk 2612."
 
 <p align="center">
   <strong>Figure 2.2 - Standard Routes</strong><br>
@@ -165,7 +165,7 @@ The Khaleej vACC Operations Department maintains an up-to-date route database on
 | Destination                                                            | Level Restriction | Routing                       |
 |------------------------------------------------------------------------|-------------------|-------------------------------|
 | Northern Emirates (OMDB, OMDW, OMSJ, OMRK, OMFJ) (FL210 @ ASTOG)       | FL210             | ALSEM L305 ASTOG              |
-| Southern Emirates (OMAA, OMAD, OMAM, OMAL)                             | FL270 (FL210 to OMAA, OMAD, OMAM, OMAL) | KUPRO   |
+| Southern Emirates (OMAA, OMAD, OMAM, OMAL)                             | FL210             | KUPRO                         |
 | Transiting Tehran FIR (FL230 @ DASUT)                                  | FL230             | VAXIN T800 DASUT              |
 | Transiting Tehran FIR (FL190 @ RAGAS)                                  | FL190             | ALVEN P550 RAGAS              |
 | Bahrain (OBBI, OBBS, OBKH)                                             | 12,000FT          | TULUB                         |
