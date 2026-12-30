@@ -1,4 +1,4 @@
-## 1. General Procedures
+# 1. General Procedures
 ### 1.1 General provisions
 The Approach Control Radar ensures surveillance-based separation services for arriving aircraft, as well as between arriving and departing aircraft, within the Doha Terminal Maneuvering Area (TMA). This encompasses Doha International Airport (DIA/OTBD), Hamad International Airport (DOH/OTHH), and Al-Udeid Airbase (OTBH).
 
@@ -23,14 +23,14 @@ Controllers are required to employ suitable speed and altitude instructions, alo
 #### 1.2.2 Wake turbulence separation
 The applicable Recategorisation Wake Turbulence Separation Minima (**RECAT**) must always be enforced for aircraft operating below **6,000FT** under the following conditions:
 
-- When an aircraft is directly behind another at the same altitude or within **1,000FT** below.  
-- When both aircraft are utilizing the same runway or parallel runways separated by less than **760 meters**.  
-- When an aircraft is crossing behind another at the same altitude or within **1,000FT** below.  
+- The following aircraft is directly behind the preceding aircraft, at the same altitude or less than **1,000 ft** below it.
+- Both aircraft are using the same runway, or parallel runways separated by less than **760 m**.
+- An aircraft is crossing behind another, at the same altitude or less than **1,000 ft** below it.
 
 ---
 
 ### 1.3 Doha TMA runway configuration
-Due to the interactions between departure and arrival procedures, the runway direction in the Doha TMA is determined by the active runway configuration at Hamad (OTHH). Consequently, Doha (OTBD) and Al-Udeid (OTBH) must always operate in the same runway configuration as Hamad.  
+Due to the interactions between departure and arrival procedures, the runway direction in the Doha TMA is determined by the active runway configuration at Hamad (OTHH). Consequently, Doha (OTBD) and Al-Udeid (OTBH) must always operate in the same runway configuration as Hamad (OTHH).  
 
 ---
 
@@ -42,7 +42,7 @@ To manage controller workload during peak traffic periods, the **Doha Terminal M
   Responsible for air traffic within **Doha TMA 3** from **4500FT up to FL245** (Excluding Doha Approach Sectors).
 
 - **Doha Approach**  
-  Responsible for air traffic within **Doha TMA 1, 1A, and 2** from **12,000FT down to 2,500FT**  (Excluding Doha Director Sectors).
+  Responsible for air traffic within **Doha TMA 1, 1A, and 2** from **2500FT up to 12000FT**  (Excluding Doha Director Sectors).
 
 - **Doha Director**  
   Responsible for managing **downwind traffic** from **4,000FT and below** (Excluding the Doha Control Zone).
@@ -69,4 +69,4 @@ Sectors not included in this priority order may be opened at any time.
 |   DOH_F2_APP  |       DOH_R1_APP,<br>DOH_F1_APP,<br>OTHH_1_TWR              |                                        |
 
 #### 1.4.4 Sector top-down coverage
-When the lower sector is offline, Doha Radar shall provide top-down coverage for Doha in addition to its designated areas of responsibility. This responsibility transitions to Doha Approach when it is online. Controllers are strongly encouraged to obtain the Tier-2 Military Endorsement to ensure proficiency in delivering military air traffic services at Al-Udeid Airbase (OTBH).
+When the lower sector is offline, Doha Radar shall provide top-down coverage for Doha in addition to its designated areas of responsibility. This responsibility transitions to Doha Approach when it is online. 
